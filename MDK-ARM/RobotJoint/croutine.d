@@ -1,0 +1,13 @@
+robotjoint\croutine.o: ..\Middlewares\Third_Party\FreeRTOS\Source\croutine.c
+robotjoint\croutine.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/FreeRTOS.h
+robotjoint\croutine.o: D:\Keil_v5\ARM\Compiler_5.06\Bin\..\include\stddef.h
+robotjoint\croutine.o: D:\Keil_v5\ARM\Compiler_5.06\Bin\..\include\stdint.h
+robotjoint\croutine.o: ../Core/Inc/FreeRTOSConfig.h
+robotjoint\croutine.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/projdefs.h
+robotjoint\croutine.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/portable.h
+robotjoint\croutine.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/deprecated_definitions.h
+robotjoint\croutine.o: ../Middlewares/Third_Party/FreeRTOS/Source/portable/RVDS/ARM_CM4F/portmacro.h
+robotjoint\croutine.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/mpu_wrappers.h
+robotjoint\croutine.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/task.h
+robotjoint\croutine.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/list.h
+robotjoint\croutine.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/croutine.h

@@ -1,0 +1,16 @@
+robotjoint\task_manager.o: ..\Tasks\task_manager.c
+robotjoint\task_manager.o: ..\Tasks\task_manager.h
+robotjoint\task_manager.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/FreeRTOS.h
+robotjoint\task_manager.o: D:\Keil_v5\ARM\Compiler_5.06\Bin\..\include\stddef.h
+robotjoint\task_manager.o: D:\Keil_v5\ARM\Compiler_5.06\Bin\..\include\stdint.h
+robotjoint\task_manager.o: ../Core/Inc/FreeRTOSConfig.h
+robotjoint\task_manager.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/projdefs.h
+robotjoint\task_manager.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/portable.h
+robotjoint\task_manager.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/deprecated_definitions.h
+robotjoint\task_manager.o: ../Middlewares/Third_Party/FreeRTOS/Source/portable/RVDS/ARM_CM4F/portmacro.h
+robotjoint\task_manager.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/mpu_wrappers.h
+robotjoint\task_manager.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/task.h
+robotjoint\task_manager.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/list.h
+robotjoint\task_manager.o: D:\Keil_v5\ARM\Compiler_5.06\Bin\..\include\stdbool.h
+robotjoint\task_manager.o: ..\Tasks\task_service.h
+robotjoint\task_manager.o: ..\Tasks\task_supervisor.h

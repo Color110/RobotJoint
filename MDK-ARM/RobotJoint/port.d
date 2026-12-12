@@ -1,0 +1,12 @@
+robotjoint\port.o: ..\Middlewares\Third_Party\FreeRTOS\Source\portable\RVDS\ARM_CM4F\port.c
+robotjoint\port.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/FreeRTOS.h
+robotjoint\port.o: D:\Keil_v5\ARM\Compiler_5.06\Bin\..\include\stddef.h
+robotjoint\port.o: D:\Keil_v5\ARM\Compiler_5.06\Bin\..\include\stdint.h
+robotjoint\port.o: ../Core/Inc/FreeRTOSConfig.h
+robotjoint\port.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/projdefs.h
+robotjoint\port.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/portable.h
+robotjoint\port.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/deprecated_definitions.h
+robotjoint\port.o: ../Middlewares/Third_Party/FreeRTOS/Source/portable/RVDS/ARM_CM4F/portmacro.h
+robotjoint\port.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/mpu_wrappers.h
+robotjoint\port.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/task.h
+robotjoint\port.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/list.h

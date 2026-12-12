@@ -1,0 +1,14 @@
+robotjoint\heap_4.o: ..\Middlewares\Third_Party\FreeRTOS\Source\portable\MemMang\heap_4.c
+robotjoint\heap_4.o: D:\Keil_v5\ARM\Compiler_5.06\Bin\..\include\stdlib.h
+robotjoint\heap_4.o: D:\Keil_v5\ARM\Compiler_5.06\Bin\..\include\string.h
+robotjoint\heap_4.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/FreeRTOS.h
+robotjoint\heap_4.o: D:\Keil_v5\ARM\Compiler_5.06\Bin\..\include\stddef.h
+robotjoint\heap_4.o: D:\Keil_v5\ARM\Compiler_5.06\Bin\..\include\stdint.h
+robotjoint\heap_4.o: ../Core/Inc/FreeRTOSConfig.h
+robotjoint\heap_4.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/projdefs.h
+robotjoint\heap_4.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/portable.h
+robotjoint\heap_4.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/deprecated_definitions.h
+robotjoint\heap_4.o: ../Middlewares/Third_Party/FreeRTOS/Source/portable/RVDS/ARM_CM4F/portmacro.h
+robotjoint\heap_4.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/mpu_wrappers.h
+robotjoint\heap_4.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/task.h
+robotjoint\heap_4.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/list.h

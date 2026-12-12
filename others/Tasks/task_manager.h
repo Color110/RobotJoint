@@ -1,0 +1,52 @@
+#ifndef TASK_MANAGER_H
+#define TASK_MANAGER_H
+
+#include "FreeRTOS.h"
+#include "task.h"
+
+#include <stdbool.h>
+#include <stdint.h>
+
+typedef enum
+{
+    TASK_SERVICE = 0,
+    TASK_SUPERVISOR,
+    TASK_COUNT
+
+} TaskId_t;
+
+
+typedef struct
+{
+    eTaskState state;
+
+    UBaseType_t priority;
+
+    uint32_t min_free_bytes;
+
+} TaskDiag_t;
+
+
+/* 调试诊断数据 */
+
+extern volatile TaskDiag_t
+    g_task_diag[TASK_COUNT];
+
+extern volatile uint32_t
+    g_task_diag_samples;
+
+
+/* 创建所有正式任务 */
+bool TaskManager_Init(void);
+
+
+/* 获取指定任务句柄 */
+TaskHandle_t TaskManager_GetHandle(
+    TaskId_t id
+);
+
+
+/* 采集任务诊断信息 */
+void TaskManager_Sample(void);
+
+#endif

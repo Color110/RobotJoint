@@ -1,0 +1,15 @@
+robotjoint\timers.o: ..\Middlewares\Third_Party\FreeRTOS\Source\timers.c
+robotjoint\timers.o: D:\Keil_v5\ARM\Compiler_5.06\Bin\..\include\stdlib.h
+robotjoint\timers.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/FreeRTOS.h
+robotjoint\timers.o: D:\Keil_v5\ARM\Compiler_5.06\Bin\..\include\stddef.h
+robotjoint\timers.o: D:\Keil_v5\ARM\Compiler_5.06\Bin\..\include\stdint.h
+robotjoint\timers.o: ../Core/Inc/FreeRTOSConfig.h
+robotjoint\timers.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/projdefs.h
+robotjoint\timers.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/portable.h
+robotjoint\timers.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/deprecated_definitions.h
+robotjoint\timers.o: ../Middlewares/Third_Party/FreeRTOS/Source/portable/RVDS/ARM_CM4F/portmacro.h
+robotjoint\timers.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/mpu_wrappers.h
+robotjoint\timers.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/task.h
+robotjoint\timers.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/list.h
+robotjoint\timers.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/queue.h
+robotjoint\timers.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/timers.h
