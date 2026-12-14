@@ -25,6 +25,8 @@
 #include "FreeRTOS.h"
 #include "task.h"
 #include "task_manager.h"
+#include "bsp_time.h"
+#include "command_buffer.h"
 /* USER CODE END Includes */
 
 /* Private typedef -----------------------------------------------------------*/
@@ -89,6 +91,23 @@ int main(void)
   /* Initialize all configured peripherals */
   MX_GPIO_Init();
   /* USER CODE BEGIN 2 */
+	if (!BSP_Time_Init())
+	{
+			Error_Handler();
+
+			for (;;)
+			{
+			}
+	}
+  if (!CommandBuffer_Init())
+  {
+      Error_Handler();
+
+      for (;;)
+      {
+      }
+  }
+
   if (!TaskManager_Init())
   {
       Error_Handler();

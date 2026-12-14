@@ -22,6 +22,7 @@
 "robotjoint\stm32g4xx_hal_cortex.o"
 "robotjoint\bsp_led.o"
 "robotjoint\bsp_key.o"
+"robotjoint\bsp_time.o"
 "robotjoint\task_service.o"
 "robotjoint\task_supervisor.o"
 "robotjoint\task_manager.o"
@@ -35,6 +36,9 @@
 "robotjoint\stream_buffer.o"
 "robotjoint\tasks.o"
 "robotjoint\timers.o"
+"robotjoint\profiler.o"
+"robotjoint\command_buffer.o"
+"robotjoint\state_machine.o"
 --strict --scatter "stm32g474xx_flash.sct"
 --summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols
 --info sizes --info totals --info unused --info veneers

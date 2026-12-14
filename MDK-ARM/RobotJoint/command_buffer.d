@@ -1,0 +1,15 @@
+robotjoint\command_buffer.o: ..\Services\DataExchange\command_buffer.c
+robotjoint\command_buffer.o: ..\Services\DataExchange\command_buffer.h
+robotjoint\command_buffer.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/FreeRTOS.h
+robotjoint\command_buffer.o: D:\Keil_v5\ARM\Compiler_5.06\Bin\..\include\stddef.h
+robotjoint\command_buffer.o: D:\Keil_v5\ARM\Compiler_5.06\Bin\..\include\stdint.h
+robotjoint\command_buffer.o: ../Core/Inc/FreeRTOSConfig.h
+robotjoint\command_buffer.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/projdefs.h
+robotjoint\command_buffer.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/portable.h
+robotjoint\command_buffer.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/deprecated_definitions.h
+robotjoint\command_buffer.o: ../Middlewares/Third_Party/FreeRTOS/Source/portable/RVDS/ARM_CM4F/portmacro.h
+robotjoint\command_buffer.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/mpu_wrappers.h
+robotjoint\command_buffer.o: D:\Keil_v5\ARM\Compiler_5.06\Bin\..\include\stdbool.h
+robotjoint\command_buffer.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/queue.h
+robotjoint\command_buffer.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/task.h
+robotjoint\command_buffer.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/list.h

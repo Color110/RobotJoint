@@ -116,6 +116,8 @@ to exclude the API function. */
 #define INCLUDE_uxTaskGetStackHighWaterMark  1
 #define INCLUDE_xTaskGetCurrentTaskHandle    1
 #define INCLUDE_eTaskGetState                1
+
+#define configUSE_TASK_NOTIFICATIONS     1
 //#define INCLUDE_xTaskDelayUntil 1
 /*
  * The CMSIS-RTOS V2 FreeRTOS wrapper is dependent on the heap implementation used
