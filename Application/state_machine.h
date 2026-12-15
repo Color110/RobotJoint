@@ -31,7 +31,8 @@ enum {
     SM_FAULT_SELF_TEST    = 1U << 1,
     SM_FAULT_NOT_READY    = 1U << 2,
     SM_FAULT_STOP_TIMEOUT = 1U << 3,
-    SM_FAULT_BAD_STATE    = 1U << 4
+    SM_FAULT_BAD_STATE    = 1U << 4,
+    SM_FAULT_TASK_HEALTH  = 1U << 5
 };
 
 /* 外部输入条件 */

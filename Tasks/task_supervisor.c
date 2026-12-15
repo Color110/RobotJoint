@@ -7,7 +7,10 @@
 #include "profiler.h"
 #include "command_buffer.h"
 #include "state_machine.h"
+#include "health_monitor.h"
 
+/* 仅用于断电故障注入实验 */
+volatile uint32_t g_demo_skip_supervisor_beat;
 
 /* 原有实时性能诊断变量 */
 
@@ -101,6 +104,10 @@ static SmInputs_t ReadDemo(
             s->state != JOINT_STOPPING ||
             now - s->entered >= 100U
         );
+    if (Health_Faults() != 0U)
+    {
+        in.fault_bits |= SM_FAULT_TASK_HEALTH;
+    }
 
     return in;
 }
@@ -212,11 +219,12 @@ void Task_Supervisor_Run(void)
 
             /* 检查指令时效和状态转移条件 */
 
-            if (!StateMachine_Fresh(
+            if ((event != SM_STOP &&
+                !StateMachine_Fresh(
                     &sm,
                     (uint32_t)cmd.tick,
                     now
-                ) ||
+                )) ||
                 !StateMachine_Request(
                     &sm,
                     event,
@@ -260,6 +268,17 @@ void Task_Supervisor_Run(void)
             &g_supervisor_perf,
             start
         );
+        if (!g_demo_skip_supervisor_beat)
+        {
+            Health_Report(
+                HEALTH_SUPERVISOR,
+                g_supervisor_perf.max_elapsed,
+                g_supervisor_perf.max_period_error,
+                g_supervisor_overruns,
+                (uint32_t)sm.state,
+                sm.faults
+            );
+        }
 
 
         /* 8. 固定周期调度 */

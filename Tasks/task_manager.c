@@ -4,7 +4,7 @@
 #include "task_supervisor.h"
 
 #include <stddef.h>
-
+#include "task_diagnostics.h"
 
 /* 任务句柄 */
 
@@ -17,6 +17,9 @@ static StaticTask_t service_tcb;
 
 static StaticTask_t supervisor_tcb;
 
+static StaticTask_t safety_tcb;
+
+static StaticTask_t telemetry_tcb;
 
 /* 静态任务栈 */
 
@@ -26,7 +29,9 @@ static StackType_t supervisor_stack[512];
 
 static StaticTask_t xIdleTaskTCB;
 static StackType_t uxIdleTaskStack[configMINIMAL_STACK_SIZE];
+static StackType_t safety_stack[256];
 
+static StackType_t telemetry_stack[512];
 
 /* 任务诊断信息 */
 
@@ -86,7 +91,30 @@ static void SupervisorEntry(void *arg)
     {
     }
 }
+static void SafetyEntry(void *arg)
+{
+    (void)arg;
 
+    Task_Safety_Run();
+
+    configASSERT(0);
+
+    for (;;)
+    {
+    }
+}
+static void TelemetryEntry(void *arg)
+{
+    (void)arg;
+
+    Task_Telemetry_Run();
+
+    configASSERT(0);
+
+    for (;;)
+    {
+    }
+}
 
 /* 创建所有业务任务 */
 
@@ -113,9 +141,32 @@ bool TaskManager_Init(void)
             supervisor_stack,
             &supervisor_tcb
         );
+    handles[TASK_SAFETY] =
+    xTaskCreateStatic(
+            SafetyEntry,
+            "Safety",
+            256,
+            NULL,
+            6,
+            safety_stack,
+            &safety_tcb
+        );
+
+    handles[TASK_TELEMETRY] =
+        xTaskCreateStatic(
+            TelemetryEntry,
+            "Telemetry",
+            512,
+            NULL,
+            2,
+            telemetry_stack,
+            &telemetry_tcb
+        );
 
     return handles[TASK_SERVICE] != NULL &&
-           handles[TASK_SUPERVISOR] != NULL;
+           handles[TASK_SUPERVISOR] != NULL&&
+           handles[TASK_SAFETY] != NULL &&
+           handles[TASK_TELEMETRY] != NULL;
 }
 
 

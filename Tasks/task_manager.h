@@ -11,6 +11,8 @@ typedef enum
 {
     TASK_SERVICE = 0,
     TASK_SUPERVISOR,
+    TASK_SAFETY,
+    TASK_TELEMETRY,
     TASK_COUNT
 
 } TaskId_t;

@@ -30,6 +30,9 @@ robotjoint\main.o: ../Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_pwr.h
 robotjoint\main.o: ../Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_pwr_ex.h
 robotjoint\main.o: ../Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_tim.h
 robotjoint\main.o: ../Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_tim_ex.h
+robotjoint\main.o: ../Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_uart.h
+robotjoint\main.o: ../Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_uart_ex.h
+robotjoint\main.o: ../Core/Inc/usart.h
 robotjoint\main.o: ../Core/Inc/gpio.h
 robotjoint\main.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/FreeRTOS.h
 robotjoint\main.o: ../Core/Inc/FreeRTOSConfig.h
@@ -43,4 +46,4 @@ robotjoint\main.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/list.h
 robotjoint\main.o: ../Tasks/task_manager.h
 robotjoint\main.o: D:\Keil_v5\ARM\Compiler_5.06\Bin\..\include\stdbool.h
 robotjoint\main.o: ../BSP/bsp_time.h
-robotjoint\main.o: ..\Services\DataExchange\command_buffer.h
+robotjoint\main.o: ../Services/DataExchange/command_buffer.h

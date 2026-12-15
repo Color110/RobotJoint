@@ -40,7 +40,10 @@ robotjoint\task_supervisor.o: ../Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_
 robotjoint\task_supervisor.o: ../Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_pwr_ex.h
 robotjoint\task_supervisor.o: ../Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_tim.h
 robotjoint\task_supervisor.o: ../Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_tim_ex.h
-robotjoint\task_supervisor.o: ..\Services\Diagnostic\profiler.h
-robotjoint\task_supervisor.o: ..\Services\DataExchange\command_buffer.h
+robotjoint\task_supervisor.o: ../Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_uart.h
+robotjoint\task_supervisor.o: ../Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_uart_ex.h
+robotjoint\task_supervisor.o: ../Services/Diagnostic/profiler.h
+robotjoint\task_supervisor.o: ../Services/DataExchange/command_buffer.h
 robotjoint\task_supervisor.o: D:\Keil_v5\ARM\Compiler_5.06\Bin\..\include\stdbool.h
-robotjoint\task_supervisor.o: ..\Application\state_machine.h
+robotjoint\task_supervisor.o: ../Application/state_machine.h
+robotjoint\task_supervisor.o: ../Services/Diagnostic/health_monitor.h

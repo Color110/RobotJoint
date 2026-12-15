@@ -15,8 +15,8 @@ robotjoint\task_service.o: ../Middlewares/Third_Party/FreeRTOS/Source/portable/R
 robotjoint\task_service.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/mpu_wrappers.h
 robotjoint\task_service.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/task.h
 robotjoint\task_service.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/list.h
-robotjoint\task_service.o: ..\Services\Diagnostic\profiler.h
-robotjoint\task_service.o: ..\Services\DataExchange\command_buffer.h
+robotjoint\task_service.o: ../Services/Diagnostic/profiler.h
+robotjoint\task_service.o: ../Services/DataExchange/command_buffer.h
 robotjoint\task_service.o: ../Core/Inc/main.h
 robotjoint\task_service.o: ../Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal.h
 robotjoint\task_service.o: ../Core/Inc/stm32g4xx_hal_conf.h
@@ -46,3 +46,6 @@ robotjoint\task_service.o: ../Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_pwr
 robotjoint\task_service.o: ../Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_pwr_ex.h
 robotjoint\task_service.o: ../Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_tim.h
 robotjoint\task_service.o: ../Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_tim_ex.h
+robotjoint\task_service.o: ../Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_uart.h
+robotjoint\task_service.o: ../Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_uart_ex.h
+robotjoint\task_service.o: ../Services/Diagnostic/health_monitor.h
