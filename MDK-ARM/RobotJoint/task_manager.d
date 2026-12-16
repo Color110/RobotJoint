@@ -15,3 +15,5 @@ robotjoint\task_manager.o: D:\Keil_v5\ARM\Compiler_5.06\Bin\..\include\stdbool.h
 robotjoint\task_manager.o: ..\Tasks\task_service.h
 robotjoint\task_manager.o: ..\Tasks\task_supervisor.h
 robotjoint\task_manager.o: ..\Tasks\task_diagnostics.h
+robotjoint\task_manager.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/semphr.h
+robotjoint\task_manager.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/queue.h

@@ -28,6 +28,26 @@ typedef struct
 
 } TaskDiag_t;
 
+typedef struct
+{
+    TaskDiag_t tasks[TASK_COUNT];
+
+    uint32_t samples;
+
+} TaskDiagSnapshot_t;
+
+
+/* 读取一份完整诊断快照 */
+
+bool TaskManager_ReadSnapshot(
+    TaskDiagSnapshot_t *out
+);
+
+
+/* 发布失败次数 */
+
+extern volatile uint32_t
+    g_task_diag_publish_drop;
 
 /* 调试诊断数据 */
 

@@ -1,0 +1,14 @@
+robotjoint\health_monitor.o: ..\Services\Diagnostic\health_monitor.c
+robotjoint\health_monitor.o: ..\Services\Diagnostic\health_monitor.h
+robotjoint\health_monitor.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/FreeRTOS.h
+robotjoint\health_monitor.o: D:\Keil_v5\ARM\Compiler_5.06\Bin\..\include\stddef.h
+robotjoint\health_monitor.o: D:\Keil_v5\ARM\Compiler_5.06\Bin\..\include\stdint.h
+robotjoint\health_monitor.o: ../Core/Inc/FreeRTOSConfig.h
+robotjoint\health_monitor.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/projdefs.h
+robotjoint\health_monitor.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/portable.h
+robotjoint\health_monitor.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/deprecated_definitions.h
+robotjoint\health_monitor.o: ../Middlewares/Third_Party/FreeRTOS/Source/portable/RVDS/ARM_CM4F/portmacro.h
+robotjoint\health_monitor.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/mpu_wrappers.h
+robotjoint\health_monitor.o: D:\Keil_v5\ARM\Compiler_5.06\Bin\..\include\stdbool.h
+robotjoint\health_monitor.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/task.h
+robotjoint\health_monitor.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/list.h

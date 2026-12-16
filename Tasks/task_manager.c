@@ -6,6 +6,16 @@
 #include <stddef.h>
 #include "task_diagnostics.h"
 
+#include "semphr.h"
+
+static StaticSemaphore_t diag_mutex_cb;
+
+static SemaphoreHandle_t diag_mutex;
+
+static bool diag_valid;
+
+volatile uint32_t g_task_diag_publish_drop;
+
 /* 任务句柄 */
 
 static TaskHandle_t handles[TASK_COUNT];
@@ -95,7 +105,7 @@ static void SafetyEntry(void *arg)
 {
     (void)arg;
 
-    Task_Safety_Run();
+    Task_Safety_Run(arg);
 
     configASSERT(0);
 
@@ -107,7 +117,7 @@ static void TelemetryEntry(void *arg)
 {
     (void)arg;
 
-    Task_Telemetry_Run();
+    Task_Telemetry_Run(arg);
 
     configASSERT(0);
 
@@ -120,6 +130,14 @@ static void TelemetryEntry(void *arg)
 
 bool TaskManager_Init(void)
 {
+    diag_mutex = xSemaphoreCreateMutexStatic(
+        &diag_mutex_cb
+    );
+
+    if (diag_mutex == NULL)
+    {
+        return false;
+    }
     handles[TASK_SERVICE] =
         xTaskCreateStatic(
             ServiceEntry,
@@ -170,6 +188,8 @@ bool TaskManager_Init(void)
 }
 
 
+
+
 /* 获取任务句柄 */
 
 TaskHandle_t TaskManager_GetHandle(TaskId_t id)
@@ -183,10 +203,12 @@ TaskHandle_t TaskManager_GetHandle(TaskId_t id)
 }
 
 
-/* 采集任务诊断信息 */
-
 void TaskManager_Sample(void)
 {
+    TaskDiag_t local[TASK_COUNT] = {0};
+
+    /* 1. 在锁外采集诊断数据 */
+
     for (unsigned i = 0; i < TASK_COUNT; ++i)
     {
         TaskHandle_t h = handles[i];
@@ -194,18 +216,92 @@ void TaskManager_Sample(void)
         if (h == NULL)
             continue;
 
-        g_task_diag[i].state =
+        local[i].state =
             eTaskGetState(h);
 
-        g_task_diag[i].priority =
+        local[i].priority =
             uxTaskPriorityGet(h);
 
-        g_task_diag[i].min_free_bytes =
+        local[i].min_free_bytes =
             (uint32_t)(
                 uxTaskGetStackHighWaterMark(h)
                 * sizeof(StackType_t)
             );
     }
 
+
+    /* 2. 尝试获取互斥锁 */
+
+    if (xSemaphoreTake(diag_mutex, 0)
+            != pdTRUE)
+    {
+        ++g_task_diag_publish_drop;
+
+        return;
+    }
+
+
+    /* 3. 发布完整诊断数据 */
+
+    for (unsigned i = 0; i < TASK_COUNT; ++i)
+    {
+        g_task_diag[i] = local[i];
+    }
+
     ++g_task_diag_samples;
+
+    diag_valid = true;
+
+
+    /* 4. 释放互斥锁 */
+
+    BaseType_t ok = xSemaphoreGive(diag_mutex);
+
+    configASSERT(ok == pdTRUE);
+
+    (void)ok;
+}
+bool TaskManager_ReadSnapshot(
+    TaskDiagSnapshot_t *out)
+{
+    if (out == NULL ||
+        diag_mutex == NULL)
+    {
+        return false;
+    }
+
+
+    /* 1. 获取互斥锁 */
+
+    if (xSemaphoreTake(diag_mutex, 0)
+            != pdTRUE)
+    {
+        return false;
+    }
+
+
+    /* 2. 复制共享诊断数据 */
+
+    bool valid = diag_valid;
+
+    if (valid)
+    {
+        for (unsigned i = 0; i < TASK_COUNT; ++i)
+        {
+            out->tasks[i] = g_task_diag[i];
+        }
+
+        out->samples = g_task_diag_samples;
+    }
+
+
+    /* 3. 释放互斥锁 */
+
+    BaseType_t ok = xSemaphoreGive(diag_mutex);
+
+    configASSERT(ok == pdTRUE);
+
+    (void)ok;
+
+    return valid;
 }

@@ -1,0 +1,15 @@
+robotjoint\task_safety.o: ..\Tasks\task_safety.c
+robotjoint\task_safety.o: ..\Tasks\task_diagnostics.h
+robotjoint\task_safety.o: ../Services/Diagnostic/health_monitor.h
+robotjoint\task_safety.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/FreeRTOS.h
+robotjoint\task_safety.o: D:\Keil_v5\ARM\Compiler_5.06\Bin\..\include\stddef.h
+robotjoint\task_safety.o: D:\Keil_v5\ARM\Compiler_5.06\Bin\..\include\stdint.h
+robotjoint\task_safety.o: ../Core/Inc/FreeRTOSConfig.h
+robotjoint\task_safety.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/projdefs.h
+robotjoint\task_safety.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/portable.h
+robotjoint\task_safety.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/deprecated_definitions.h
+robotjoint\task_safety.o: ../Middlewares/Third_Party/FreeRTOS/Source/portable/RVDS/ARM_CM4F/portmacro.h
+robotjoint\task_safety.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/mpu_wrappers.h
+robotjoint\task_safety.o: D:\Keil_v5\ARM\Compiler_5.06\Bin\..\include\stdbool.h
+robotjoint\task_safety.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/task.h
+robotjoint\task_safety.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/list.h

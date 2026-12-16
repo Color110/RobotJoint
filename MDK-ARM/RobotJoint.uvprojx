@@ -687,6 +687,11 @@
               <FileType>1</FileType>
               <FilePath>..\BSP\bsp_time.c</FilePath>
             </File>
+            <File>
+              <FileName>bsp_uart.c</FileName>
+              <FileType>1</FileType>
+              <FilePath>..\BSP\bsp_uart.c</FilePath>
+            </File>
           </Files>
         </Group>
         <Group>
@@ -706,6 +711,16 @@
               <FileName>task_manager.c</FileName>
               <FileType>1</FileType>
               <FilePath>..\Tasks\task_manager.c</FilePath>
+            </File>
+            <File>
+              <FileName>task_telemetry.c</FileName>
+              <FileType>1</FileType>
+              <FilePath>..\Tasks\task_telemetry.c</FilePath>
+            </File>
+            <File>
+              <FileName>task_safety.c</FileName>
+              <FileType>1</FileType>
+              <FilePath>..\Tasks\task_safety.c</FilePath>
             </File>
           </Files>
         </Group>
@@ -904,6 +919,11 @@
               <FileName>command_buffer.c</FileName>
               <FileType>1</FileType>
               <FilePath>..\Services\DataExchange\command_buffer.c</FilePath>
+            </File>
+            <File>
+              <FileName>health_monitor.c</FileName>
+              <FileType>1</FileType>
+              <FilePath>..\Services\Diagnostic\health_monitor.c</FilePath>
             </File>
           </Files>
         </Group>
