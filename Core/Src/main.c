@@ -28,6 +28,7 @@
 #include "task_manager.h"
 #include "bsp_time.h"
 #include "command_buffer.h"
+#include "system_sync.h"
 /* USER CODE END Includes */
 
 /* Private typedef -----------------------------------------------------------*/
@@ -102,6 +103,14 @@ int main(void)
 			}
 	}
   if (!CommandBuffer_Init())
+  {
+      Error_Handler();
+
+      for (;;)
+      {
+      }
+  }
+  if (!SystemSync_Init())
   {
       Error_Handler();
 

@@ -16,3 +16,6 @@ robotjoint\task_telemetry.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/
 robotjoint\task_telemetry.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/list.h
 robotjoint\task_telemetry.o: D:\Keil_v5\ARM\Compiler_5.06\Bin\..\include\stdio.h
 robotjoint\task_telemetry.o: ..\Tasks\task_manager.h
+robotjoint\task_telemetry.o: ../Services/DataExchange/system_sync.h
+robotjoint\task_telemetry.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/event_groups.h
+robotjoint\task_telemetry.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/timers.h

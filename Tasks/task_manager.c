@@ -7,6 +7,7 @@
 #include "task_diagnostics.h"
 
 #include "semphr.h"
+#include "system_sync.h"
 
 static StaticSemaphore_t diag_mutex_cb;
 
@@ -249,6 +250,7 @@ void TaskManager_Sample(void)
     }
 
     ++g_task_diag_samples;
+    bool first = !diag_valid;
 
     diag_valid = true;
 
@@ -260,6 +262,12 @@ void TaskManager_Sample(void)
     configASSERT(ok == pdTRUE);
 
     (void)ok;
+    if (first && ok == pdTRUE)
+    {
+        SystemSync_Mark(
+            SYNC_DIAG_READY
+        );
+    }
 }
 bool TaskManager_ReadSnapshot(
     TaskDiagSnapshot_t *out)

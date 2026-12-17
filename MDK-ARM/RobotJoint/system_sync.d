@@ -1,0 +1,16 @@
+robotjoint\system_sync.o: ..\Services\DataExchange\system_sync.c
+robotjoint\system_sync.o: ..\Services\DataExchange\system_sync.h
+robotjoint\system_sync.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/FreeRTOS.h
+robotjoint\system_sync.o: D:\Keil_v5\ARM\Compiler_5.06\Bin\..\include\stddef.h
+robotjoint\system_sync.o: D:\Keil_v5\ARM\Compiler_5.06\Bin\..\include\stdint.h
+robotjoint\system_sync.o: ../Core/Inc/FreeRTOSConfig.h
+robotjoint\system_sync.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/projdefs.h
+robotjoint\system_sync.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/portable.h
+robotjoint\system_sync.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/deprecated_definitions.h
+robotjoint\system_sync.o: ../Middlewares/Third_Party/FreeRTOS/Source/portable/RVDS/ARM_CM4F/portmacro.h
+robotjoint\system_sync.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/mpu_wrappers.h
+robotjoint\system_sync.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/event_groups.h
+robotjoint\system_sync.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/timers.h
+robotjoint\system_sync.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/task.h
+robotjoint\system_sync.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/list.h
+robotjoint\system_sync.o: D:\Keil_v5\ARM\Compiler_5.06\Bin\..\include\stdbool.h

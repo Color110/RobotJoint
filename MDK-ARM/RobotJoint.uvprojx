@@ -925,6 +925,11 @@
               <FileType>1</FileType>
               <FilePath>..\Services\Diagnostic\health_monitor.c</FilePath>
             </File>
+            <File>
+              <FileName>system_sync.c</FileName>
+              <FileType>1</FileType>
+              <FilePath>..\Services\DataExchange\system_sync.c</FilePath>
+            </File>
           </Files>
         </Group>
         <Group>

@@ -45,6 +45,7 @@
 "robotjoint\profiler.o"
 "robotjoint\command_buffer.o"
 "robotjoint\health_monitor.o"
+"robotjoint\system_sync.o"
 "robotjoint\state_machine.o"
 --strict --scatter "stm32g474xx_flash.sct"
 --summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols

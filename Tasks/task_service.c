@@ -37,6 +37,9 @@ volatile uint32_t g_cmd_tx_ok;
 
 volatile uint32_t g_cmd_tx_fail;
 
+//linshi
+volatile uint32_t g_test_notify_count;
+
 static uint32_t seq;
 
 
@@ -111,7 +114,6 @@ void Task_Service_Run(void)
 
         KeyEvent_t e2 =
             BSP_Key_Poll(KEY_2, ms);
-
 
         /* 3. 发送按键事件 */
 

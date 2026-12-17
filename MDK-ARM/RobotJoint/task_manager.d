@@ -17,3 +17,6 @@ robotjoint\task_manager.o: ..\Tasks\task_supervisor.h
 robotjoint\task_manager.o: ..\Tasks\task_diagnostics.h
 robotjoint\task_manager.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/semphr.h
 robotjoint\task_manager.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/queue.h
+robotjoint\task_manager.o: ../Services/DataExchange/system_sync.h
+robotjoint\task_manager.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/event_groups.h
+robotjoint\task_manager.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/timers.h

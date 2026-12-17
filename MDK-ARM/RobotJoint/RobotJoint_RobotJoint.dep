@@ -1,7 +1,7 @@
 Dependencies for Project 'RobotJoint', Target 'RobotJoint': (DO NOT MODIFY !)
 CompilerVersion: 5060960::V5.06 update 7 (build 960)::.\Compiler_5.06
 F (startup_stm32g474xx.s)(0x6B21045D)(--cpu Cortex-M4.fp.sp -g --apcs=interwork -I.\RTE\_RobotJoint-ID:\Keil_v5\ARM\Packs\ARM\CMSIS\5.9.0\CMSIS\Core\Include--pd "__UVISION_VERSION SETA 539" --pd "_RTE_ SETA 1" --pd "STM32G474xx SETA 1" --pd "_RTE_ SETA 1"--list startup_stm32g474xx.lst --xref -o robotjoint\startup_stm32g474xx.o --depend robotjoint\startup_stm32g474xx.d)
-F (../Core/Src/main.c)(0x6B2119ED)(--c99 -c --cpu Cortex-M4.fp.sp -g -O3 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32G4xx_HAL_Driver/Inc -I ../Drivers/STM32G4xx_HAL_Driver/Inc/Legacy -I ../BSP -I ../Tasks -I ../Config -I ../Middlewares/Third_Party/FreeRTOS/Source/include -I ../Middlewares/Third_Party/FreeRTOS/Source/portable/RVDS/ARM_CM4F -I ../Drivers/CMSIS/Device/ST/STM32G4xx/Include -I ../Drivers/CMSIS/Include -I ../Services/Diagnostic -I ../Services/DataExchange -I ../Application-I.\RTE\_RobotJoint-ID:\Keil_v5\ARM\Packs\ARM\CMSIS\5.9.0\CMSIS\Core\Include-D__UVISION_VERSION="539" -D_RTE_ -DSTM32G474xx -D_RTE_ -DUSE_HAL_DRIVER -DSTM32G474xx-o robotjoint\main.o --omf_browse robotjoint\main.crf --depend robotjoint\main.d)
+F (../Core/Src/main.c)(0x6B233D3E)(--c99 -c --cpu Cortex-M4.fp.sp -g -O3 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32G4xx_HAL_Driver/Inc -I ../Drivers/STM32G4xx_HAL_Driver/Inc/Legacy -I ../BSP -I ../Tasks -I ../Config -I ../Middlewares/Third_Party/FreeRTOS/Source/include -I ../Middlewares/Third_Party/FreeRTOS/Source/portable/RVDS/ARM_CM4F -I ../Drivers/CMSIS/Device/ST/STM32G4xx/Include -I ../Drivers/CMSIS/Include -I ../Services/Diagnostic -I ../Services/DataExchange -I ../Application-I.\RTE\_RobotJoint-ID:\Keil_v5\ARM\Packs\ARM\CMSIS\5.9.0\CMSIS\Core\Include-D__UVISION_VERSION="539" -D_RTE_ -DSTM32G474xx -D_RTE_ -DUSE_HAL_DRIVER -DSTM32G474xx-o robotjoint\main.o --omf_browse robotjoint\main.crf --depend robotjoint\main.d)
 I (../Core/Inc/main.h)(0x6B124BCA)
 I (../Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal.h)(0x6B03F98D)
 I (../Core/Inc/stm32g4xx_hal_conf.h)(0x6B21045A)
@@ -49,6 +49,9 @@ I (../Tasks/task_manager.h)(0x6B220AAB)
 I (D:\Keil_v5\ARM\Compiler_5.06\include\stdbool.h)(0x5E8E3CC2)
 I (../BSP/bsp_time.h)(0x6B213ECF)
 I (../Services/DataExchange/command_buffer.h)(0x6B1FE5FF)
+I (../Services/DataExchange/system_sync.h)(0x6B228D0D)
+I (../Middlewares/Third_Party/FreeRTOS/Source/include/event_groups.h)(0x6B1CFE6B)
+I (../Middlewares/Third_Party/FreeRTOS/Source/include/timers.h)(0x6B1CFE6A)
 F (../Core/Src/gpio.c)(0x6B124B9F)(--c99 -c --cpu Cortex-M4.fp.sp -g -O3 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32G4xx_HAL_Driver/Inc -I ../Drivers/STM32G4xx_HAL_Driver/Inc/Legacy -I ../BSP -I ../Tasks -I ../Config -I ../Middlewares/Third_Party/FreeRTOS/Source/include -I ../Middlewares/Third_Party/FreeRTOS/Source/portable/RVDS/ARM_CM4F -I ../Drivers/CMSIS/Device/ST/STM32G4xx/Include -I ../Drivers/CMSIS/Include -I ../Services/Diagnostic -I ../Services/DataExchange -I ../Application-I.\RTE\_RobotJoint-ID:\Keil_v5\ARM\Packs\ARM\CMSIS\5.9.0\CMSIS\Core\Include-D__UVISION_VERSION="539" -D_RTE_ -DSTM32G474xx -D_RTE_ -DUSE_HAL_DRIVER -DSTM32G474xx-o robotjoint\gpio.o --omf_browse robotjoint\gpio.crf --depend robotjoint\gpio.d)
 I (../Core/Inc/gpio.h)(0x6B115373)
 I (../Core/Inc/main.h)(0x6B124BCA)
@@ -873,7 +876,7 @@ I (../Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_tim.h)(0x6B03F98D)
 I (../Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_tim_ex.h)(0x6B03F98D)
 I (../Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_uart.h)(0x6B03F98D)
 I (../Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_uart_ex.h)(0x6B03F98D)
-F (..\BSP\bsp_uart.c)(0x6B21342F)(--c99 -c --cpu Cortex-M4.fp.sp -g -O3 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32G4xx_HAL_Driver/Inc -I ../Drivers/STM32G4xx_HAL_Driver/Inc/Legacy -I ../BSP -I ../Tasks -I ../Config -I ../Middlewares/Third_Party/FreeRTOS/Source/include -I ../Middlewares/Third_Party/FreeRTOS/Source/portable/RVDS/ARM_CM4F -I ../Drivers/CMSIS/Device/ST/STM32G4xx/Include -I ../Drivers/CMSIS/Include -I ../Services/Diagnostic -I ../Services/DataExchange -I ../Application-I.\RTE\_RobotJoint-ID:\Keil_v5\ARM\Packs\ARM\CMSIS\5.9.0\CMSIS\Core\Include-D__UVISION_VERSION="539" -D_RTE_ -DSTM32G474xx -D_RTE_ -DUSE_HAL_DRIVER -DSTM32G474xx-o robotjoint\bsp_uart.o --omf_browse robotjoint\bsp_uart.crf --depend robotjoint\bsp_uart.d)
+F (..\BSP\bsp_uart.c)(0x6B237B0B)(--c99 -c --cpu Cortex-M4.fp.sp -g -O3 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32G4xx_HAL_Driver/Inc -I ../Drivers/STM32G4xx_HAL_Driver/Inc/Legacy -I ../BSP -I ../Tasks -I ../Config -I ../Middlewares/Third_Party/FreeRTOS/Source/include -I ../Middlewares/Third_Party/FreeRTOS/Source/portable/RVDS/ARM_CM4F -I ../Drivers/CMSIS/Device/ST/STM32G4xx/Include -I ../Drivers/CMSIS/Include -I ../Services/Diagnostic -I ../Services/DataExchange -I ../Application-I.\RTE\_RobotJoint-ID:\Keil_v5\ARM\Packs\ARM\CMSIS\5.9.0\CMSIS\Core\Include-D__UVISION_VERSION="539" -D_RTE_ -DSTM32G474xx -D_RTE_ -DUSE_HAL_DRIVER -DSTM32G474xx-o robotjoint\bsp_uart.o --omf_browse robotjoint\bsp_uart.crf --depend robotjoint\bsp_uart.d)
 I (..\BSP\bsp_uart.h)(0x6B21343C)
 I (D:\Keil_v5\ARM\Compiler_5.06\include\stdbool.h)(0x5E8E3CC2)
 I (D:\Keil_v5\ARM\Compiler_5.06\include\stdint.h)(0x5E8E3CC2)
@@ -910,7 +913,7 @@ I (../Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_tim_ex.h)(0x6B03F98D)
 I (../Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_uart.h)(0x6B03F98D)
 I (../Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_uart_ex.h)(0x6B03F98D)
 I (D:\Keil_v5\ARM\Compiler_5.06\include\string.h)(0x5E8E3CC2)
-F (..\Tasks\task_service.c)(0x6B21254A)(--c99 -c --cpu Cortex-M4.fp.sp -g -O3 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32G4xx_HAL_Driver/Inc -I ../Drivers/STM32G4xx_HAL_Driver/Inc/Legacy -I ../BSP -I ../Tasks -I ../Config -I ../Middlewares/Third_Party/FreeRTOS/Source/include -I ../Middlewares/Third_Party/FreeRTOS/Source/portable/RVDS/ARM_CM4F -I ../Drivers/CMSIS/Device/ST/STM32G4xx/Include -I ../Drivers/CMSIS/Include -I ../Services/Diagnostic -I ../Services/DataExchange -I ../Application-I.\RTE\_RobotJoint-ID:\Keil_v5\ARM\Packs\ARM\CMSIS\5.9.0\CMSIS\Core\Include-D__UVISION_VERSION="539" -D_RTE_ -DSTM32G474xx -D_RTE_ -DUSE_HAL_DRIVER -DSTM32G474xx-o robotjoint\task_service.o --omf_browse robotjoint\task_service.crf --depend robotjoint\task_service.d)
+F (..\Tasks\task_service.c)(0x6B237B3F)(--c99 -c --cpu Cortex-M4.fp.sp -g -O3 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32G4xx_HAL_Driver/Inc -I ../Drivers/STM32G4xx_HAL_Driver/Inc/Legacy -I ../BSP -I ../Tasks -I ../Config -I ../Middlewares/Third_Party/FreeRTOS/Source/include -I ../Middlewares/Third_Party/FreeRTOS/Source/portable/RVDS/ARM_CM4F -I ../Drivers/CMSIS/Device/ST/STM32G4xx/Include -I ../Drivers/CMSIS/Include -I ../Services/Diagnostic -I ../Services/DataExchange -I ../Application-I.\RTE\_RobotJoint-ID:\Keil_v5\ARM\Packs\ARM\CMSIS\5.9.0\CMSIS\Core\Include-D__UVISION_VERSION="539" -D_RTE_ -DSTM32G474xx -D_RTE_ -DUSE_HAL_DRIVER -DSTM32G474xx-o robotjoint\task_service.o --omf_browse robotjoint\task_service.crf --depend robotjoint\task_service.d)
 I (..\Tasks\task_service.h)(0x6B1283AD)
 I (../BSP/bsp_led.h)(0x6B1257FC)
 I (D:\Keil_v5\ARM\Compiler_5.06\include\stdint.h)(0x5E8E3CC2)
@@ -960,7 +963,7 @@ I (../Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_tim_ex.h)(0x6B03F98D)
 I (../Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_uart.h)(0x6B03F98D)
 I (../Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_uart_ex.h)(0x6B03F98D)
 I (../Services/Diagnostic/health_monitor.h)(0x6B20F5DB)
-F (..\Tasks\task_supervisor.c)(0x6B212D1A)(--c99 -c --cpu Cortex-M4.fp.sp -g -O3 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32G4xx_HAL_Driver/Inc -I ../Drivers/STM32G4xx_HAL_Driver/Inc/Legacy -I ../BSP -I ../Tasks -I ../Config -I ../Middlewares/Third_Party/FreeRTOS/Source/include -I ../Middlewares/Third_Party/FreeRTOS/Source/portable/RVDS/ARM_CM4F -I ../Drivers/CMSIS/Device/ST/STM32G4xx/Include -I ../Drivers/CMSIS/Include -I ../Services/Diagnostic -I ../Services/DataExchange -I ../Application-I.\RTE\_RobotJoint-ID:\Keil_v5\ARM\Packs\ARM\CMSIS\5.9.0\CMSIS\Core\Include-D__UVISION_VERSION="539" -D_RTE_ -DSTM32G474xx -D_RTE_ -DUSE_HAL_DRIVER -DSTM32G474xx-o robotjoint\task_supervisor.o --omf_browse robotjoint\task_supervisor.crf --depend robotjoint\task_supervisor.d)
+F (..\Tasks\task_supervisor.c)(0x6B237B00)(--c99 -c --cpu Cortex-M4.fp.sp -g -O3 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32G4xx_HAL_Driver/Inc -I ../Drivers/STM32G4xx_HAL_Driver/Inc/Legacy -I ../BSP -I ../Tasks -I ../Config -I ../Middlewares/Third_Party/FreeRTOS/Source/include -I ../Middlewares/Third_Party/FreeRTOS/Source/portable/RVDS/ARM_CM4F -I ../Drivers/CMSIS/Device/ST/STM32G4xx/Include -I ../Drivers/CMSIS/Include -I ../Services/Diagnostic -I ../Services/DataExchange -I ../Application-I.\RTE\_RobotJoint-ID:\Keil_v5\ARM\Packs\ARM\CMSIS\5.9.0\CMSIS\Core\Include-D__UVISION_VERSION="539" -D_RTE_ -DSTM32G474xx -D_RTE_ -DUSE_HAL_DRIVER -DSTM32G474xx-o robotjoint\task_supervisor.o --omf_browse robotjoint\task_supervisor.crf --depend robotjoint\task_supervisor.d)
 I (..\Tasks\task_supervisor.h)(0x6B1283B1)
 I (../Middlewares/Third_Party/FreeRTOS/Source/include/FreeRTOS.h)(0x6B1CFE6A)
 I (D:\Keil_v5\ARM\Compiler_5.06\include\stddef.h)(0x5E8E3CC2)
@@ -1008,7 +1011,7 @@ I (../Services/DataExchange/command_buffer.h)(0x6B1FE5FF)
 I (D:\Keil_v5\ARM\Compiler_5.06\include\stdbool.h)(0x5E8E3CC2)
 I (../Application/state_machine.h)(0x6B212B26)
 I (../Services/Diagnostic/health_monitor.h)(0x6B20F5DB)
-F (..\Tasks\task_manager.c)(0x6B22503C)(--c99 -c --cpu Cortex-M4.fp.sp -g -O3 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32G4xx_HAL_Driver/Inc -I ../Drivers/STM32G4xx_HAL_Driver/Inc/Legacy -I ../BSP -I ../Tasks -I ../Config -I ../Middlewares/Third_Party/FreeRTOS/Source/include -I ../Middlewares/Third_Party/FreeRTOS/Source/portable/RVDS/ARM_CM4F -I ../Drivers/CMSIS/Device/ST/STM32G4xx/Include -I ../Drivers/CMSIS/Include -I ../Services/Diagnostic -I ../Services/DataExchange -I ../Application-I.\RTE\_RobotJoint-ID:\Keil_v5\ARM\Packs\ARM\CMSIS\5.9.0\CMSIS\Core\Include-D__UVISION_VERSION="539" -D_RTE_ -DSTM32G474xx -D_RTE_ -DUSE_HAL_DRIVER -DSTM32G474xx-o robotjoint\task_manager.o --omf_browse robotjoint\task_manager.crf --depend robotjoint\task_manager.d)
+F (..\Tasks\task_manager.c)(0x6B235477)(--c99 -c --cpu Cortex-M4.fp.sp -g -O3 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32G4xx_HAL_Driver/Inc -I ../Drivers/STM32G4xx_HAL_Driver/Inc/Legacy -I ../BSP -I ../Tasks -I ../Config -I ../Middlewares/Third_Party/FreeRTOS/Source/include -I ../Middlewares/Third_Party/FreeRTOS/Source/portable/RVDS/ARM_CM4F -I ../Drivers/CMSIS/Device/ST/STM32G4xx/Include -I ../Drivers/CMSIS/Include -I ../Services/Diagnostic -I ../Services/DataExchange -I ../Application-I.\RTE\_RobotJoint-ID:\Keil_v5\ARM\Packs\ARM\CMSIS\5.9.0\CMSIS\Core\Include-D__UVISION_VERSION="539" -D_RTE_ -DSTM32G474xx -D_RTE_ -DUSE_HAL_DRIVER -DSTM32G474xx-o robotjoint\task_manager.o --omf_browse robotjoint\task_manager.crf --depend robotjoint\task_manager.d)
 I (..\Tasks\task_manager.h)(0x6B220AAB)
 I (../Middlewares/Third_Party/FreeRTOS/Source/include/FreeRTOS.h)(0x6B1CFE6A)
 I (D:\Keil_v5\ARM\Compiler_5.06\include\stddef.h)(0x5E8E3CC2)
@@ -1027,7 +1030,10 @@ I (..\Tasks\task_supervisor.h)(0x6B1283B1)
 I (..\Tasks\task_diagnostics.h)(0x6B213004)
 I (../Middlewares/Third_Party/FreeRTOS/Source/include/semphr.h)(0x6B1CFE6B)
 I (../Middlewares/Third_Party/FreeRTOS/Source/include/queue.h)(0x6B1CFE6A)
-F (..\Tasks\task_telemetry.c)(0x6B224AC0)(--c99 -c --cpu Cortex-M4.fp.sp -g -O3 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32G4xx_HAL_Driver/Inc -I ../Drivers/STM32G4xx_HAL_Driver/Inc/Legacy -I ../BSP -I ../Tasks -I ../Config -I ../Middlewares/Third_Party/FreeRTOS/Source/include -I ../Middlewares/Third_Party/FreeRTOS/Source/portable/RVDS/ARM_CM4F -I ../Drivers/CMSIS/Device/ST/STM32G4xx/Include -I ../Drivers/CMSIS/Include -I ../Services/Diagnostic -I ../Services/DataExchange -I ../Application-I.\RTE\_RobotJoint-ID:\Keil_v5\ARM\Packs\ARM\CMSIS\5.9.0\CMSIS\Core\Include-D__UVISION_VERSION="539" -D_RTE_ -DSTM32G474xx -D_RTE_ -DUSE_HAL_DRIVER -DSTM32G474xx-o robotjoint\task_telemetry.o --omf_browse robotjoint\task_telemetry.crf --depend robotjoint\task_telemetry.d)
+I (../Services/DataExchange/system_sync.h)(0x6B228D0D)
+I (../Middlewares/Third_Party/FreeRTOS/Source/include/event_groups.h)(0x6B1CFE6B)
+I (../Middlewares/Third_Party/FreeRTOS/Source/include/timers.h)(0x6B1CFE6A)
+F (..\Tasks\task_telemetry.c)(0x6B235730)(--c99 -c --cpu Cortex-M4.fp.sp -g -O3 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32G4xx_HAL_Driver/Inc -I ../Drivers/STM32G4xx_HAL_Driver/Inc/Legacy -I ../BSP -I ../Tasks -I ../Config -I ../Middlewares/Third_Party/FreeRTOS/Source/include -I ../Middlewares/Third_Party/FreeRTOS/Source/portable/RVDS/ARM_CM4F -I ../Drivers/CMSIS/Device/ST/STM32G4xx/Include -I ../Drivers/CMSIS/Include -I ../Services/Diagnostic -I ../Services/DataExchange -I ../Application-I.\RTE\_RobotJoint-ID:\Keil_v5\ARM\Packs\ARM\CMSIS\5.9.0\CMSIS\Core\Include-D__UVISION_VERSION="539" -D_RTE_ -DSTM32G474xx -D_RTE_ -DUSE_HAL_DRIVER -DSTM32G474xx-o robotjoint\task_telemetry.o --omf_browse robotjoint\task_telemetry.crf --depend robotjoint\task_telemetry.d)
 I (..\Tasks\task_diagnostics.h)(0x6B213004)
 I (../Services/Diagnostic/health_monitor.h)(0x6B20F5DB)
 I (../Middlewares/Third_Party/FreeRTOS/Source/include/FreeRTOS.h)(0x6B1CFE6A)
@@ -1045,6 +1051,9 @@ I (../Middlewares/Third_Party/FreeRTOS/Source/include/task.h)(0x6B1CFE6A)
 I (../Middlewares/Third_Party/FreeRTOS/Source/include/list.h)(0x6B1CFE6A)
 I (D:\Keil_v5\ARM\Compiler_5.06\include\stdio.h)(0x5E8E3CC2)
 I (..\Tasks\task_manager.h)(0x6B220AAB)
+I (../Services/DataExchange/system_sync.h)(0x6B228D0D)
+I (../Middlewares/Third_Party/FreeRTOS/Source/include/event_groups.h)(0x6B1CFE6B)
+I (../Middlewares/Third_Party/FreeRTOS/Source/include/timers.h)(0x6B1CFE6A)
 F (..\Tasks\task_safety.c)(0x6B213061)(--c99 -c --cpu Cortex-M4.fp.sp -g -O3 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32G4xx_HAL_Driver/Inc -I ../Drivers/STM32G4xx_HAL_Driver/Inc/Legacy -I ../BSP -I ../Tasks -I ../Config -I ../Middlewares/Third_Party/FreeRTOS/Source/include -I ../Middlewares/Third_Party/FreeRTOS/Source/portable/RVDS/ARM_CM4F -I ../Drivers/CMSIS/Device/ST/STM32G4xx/Include -I ../Drivers/CMSIS/Include -I ../Services/Diagnostic -I ../Services/DataExchange -I ../Application-I.\RTE\_RobotJoint-ID:\Keil_v5\ARM\Packs\ARM\CMSIS\5.9.0\CMSIS\Core\Include-D__UVISION_VERSION="539" -D_RTE_ -DSTM32G474xx -D_RTE_ -DUSE_HAL_DRIVER -DSTM32G474xx-o robotjoint\task_safety.o --omf_browse robotjoint\task_safety.crf --depend robotjoint\task_safety.d)
 I (..\Tasks\task_diagnostics.h)(0x6B213004)
 I (../Services/Diagnostic/health_monitor.h)(0x6B20F5DB)
@@ -1238,7 +1247,7 @@ I (D:\Keil_v5\ARM\Compiler_5.06\include\stdbool.h)(0x5E8E3CC2)
 I (../Middlewares/Third_Party/FreeRTOS/Source/include/queue.h)(0x6B1CFE6A)
 I (../Middlewares/Third_Party/FreeRTOS/Source/include/task.h)(0x6B1CFE6A)
 I (../Middlewares/Third_Party/FreeRTOS/Source/include/list.h)(0x6B1CFE6A)
-F (..\Services\Diagnostic\health_monitor.c)(0x6B212A7D)(--c99 -c --cpu Cortex-M4.fp.sp -g -O3 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32G4xx_HAL_Driver/Inc -I ../Drivers/STM32G4xx_HAL_Driver/Inc/Legacy -I ../BSP -I ../Tasks -I ../Config -I ../Middlewares/Third_Party/FreeRTOS/Source/include -I ../Middlewares/Third_Party/FreeRTOS/Source/portable/RVDS/ARM_CM4F -I ../Drivers/CMSIS/Device/ST/STM32G4xx/Include -I ../Drivers/CMSIS/Include -I ../Services/Diagnostic -I ../Services/DataExchange -I ../Application-I.\RTE\_RobotJoint-ID:\Keil_v5\ARM\Packs\ARM\CMSIS\5.9.0\CMSIS\Core\Include-D__UVISION_VERSION="539" -D_RTE_ -DSTM32G474xx -D_RTE_ -DUSE_HAL_DRIVER -DSTM32G474xx-o robotjoint\health_monitor.o --omf_browse robotjoint\health_monitor.crf --depend robotjoint\health_monitor.d)
+F (..\Services\Diagnostic\health_monitor.c)(0x6B235F81)(--c99 -c --cpu Cortex-M4.fp.sp -g -O3 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32G4xx_HAL_Driver/Inc -I ../Drivers/STM32G4xx_HAL_Driver/Inc/Legacy -I ../BSP -I ../Tasks -I ../Config -I ../Middlewares/Third_Party/FreeRTOS/Source/include -I ../Middlewares/Third_Party/FreeRTOS/Source/portable/RVDS/ARM_CM4F -I ../Drivers/CMSIS/Device/ST/STM32G4xx/Include -I ../Drivers/CMSIS/Include -I ../Services/Diagnostic -I ../Services/DataExchange -I ../Application-I.\RTE\_RobotJoint-ID:\Keil_v5\ARM\Packs\ARM\CMSIS\5.9.0\CMSIS\Core\Include-D__UVISION_VERSION="539" -D_RTE_ -DSTM32G474xx -D_RTE_ -DUSE_HAL_DRIVER -DSTM32G474xx-o robotjoint\health_monitor.o --omf_browse robotjoint\health_monitor.crf --depend robotjoint\health_monitor.d)
 I (..\Services\Diagnostic\health_monitor.h)(0x6B20F5DB)
 I (../Middlewares/Third_Party/FreeRTOS/Source/include/FreeRTOS.h)(0x6B1CFE6A)
 I (D:\Keil_v5\ARM\Compiler_5.06\include\stddef.h)(0x5E8E3CC2)
@@ -1252,6 +1261,25 @@ I (../Middlewares/Third_Party/FreeRTOS/Source/include/mpu_wrappers.h)(0x6B1CFE6A
 I (D:\Keil_v5\ARM\Compiler_5.06\include\stdbool.h)(0x5E8E3CC2)
 I (../Middlewares/Third_Party/FreeRTOS/Source/include/task.h)(0x6B1CFE6A)
 I (../Middlewares/Third_Party/FreeRTOS/Source/include/list.h)(0x6B1CFE6A)
+I (../Services/DataExchange/system_sync.h)(0x6B228D0D)
+I (../Middlewares/Third_Party/FreeRTOS/Source/include/event_groups.h)(0x6B1CFE6B)
+I (../Middlewares/Third_Party/FreeRTOS/Source/include/timers.h)(0x6B1CFE6A)
+F (..\Services\DataExchange\system_sync.c)(0x6B228F6B)(--c99 -c --cpu Cortex-M4.fp.sp -g -O3 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32G4xx_HAL_Driver/Inc -I ../Drivers/STM32G4xx_HAL_Driver/Inc/Legacy -I ../BSP -I ../Tasks -I ../Config -I ../Middlewares/Third_Party/FreeRTOS/Source/include -I ../Middlewares/Third_Party/FreeRTOS/Source/portable/RVDS/ARM_CM4F -I ../Drivers/CMSIS/Device/ST/STM32G4xx/Include -I ../Drivers/CMSIS/Include -I ../Services/Diagnostic -I ../Services/DataExchange -I ../Application-I.\RTE\_RobotJoint-ID:\Keil_v5\ARM\Packs\ARM\CMSIS\5.9.0\CMSIS\Core\Include-D__UVISION_VERSION="539" -D_RTE_ -DSTM32G474xx -D_RTE_ -DUSE_HAL_DRIVER -DSTM32G474xx-o robotjoint\system_sync.o --omf_browse robotjoint\system_sync.crf --depend robotjoint\system_sync.d)
+I (..\Services\DataExchange\system_sync.h)(0x6B228D0D)
+I (../Middlewares/Third_Party/FreeRTOS/Source/include/FreeRTOS.h)(0x6B1CFE6A)
+I (D:\Keil_v5\ARM\Compiler_5.06\include\stddef.h)(0x5E8E3CC2)
+I (D:\Keil_v5\ARM\Compiler_5.06\include\stdint.h)(0x5E8E3CC2)
+I (../Core/Inc/FreeRTOSConfig.h)(0x6B1F9F4A)
+I (../Middlewares/Third_Party/FreeRTOS/Source/include/projdefs.h)(0x6B1CFE6B)
+I (../Middlewares/Third_Party/FreeRTOS/Source/include/portable.h)(0x6B1CFE6A)
+I (../Middlewares/Third_Party/FreeRTOS/Source/include/deprecated_definitions.h)(0x6B1CFE6A)
+I (../Middlewares/Third_Party/FreeRTOS/Source/portable/RVDS/ARM_CM4F/portmacro.h)(0x6B1CFE69)
+I (../Middlewares/Third_Party/FreeRTOS/Source/include/mpu_wrappers.h)(0x6B1CFE6A)
+I (../Middlewares/Third_Party/FreeRTOS/Source/include/event_groups.h)(0x6B1CFE6B)
+I (../Middlewares/Third_Party/FreeRTOS/Source/include/timers.h)(0x6B1CFE6A)
+I (../Middlewares/Third_Party/FreeRTOS/Source/include/task.h)(0x6B1CFE6A)
+I (../Middlewares/Third_Party/FreeRTOS/Source/include/list.h)(0x6B1CFE6A)
+I (D:\Keil_v5\ARM\Compiler_5.06\include\stdbool.h)(0x5E8E3CC2)
 F (..\Application\state_machine.c)(0x6B1FD788)(--c99 -c --cpu Cortex-M4.fp.sp -g -O3 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32G4xx_HAL_Driver/Inc -I ../Drivers/STM32G4xx_HAL_Driver/Inc/Legacy -I ../BSP -I ../Tasks -I ../Config -I ../Middlewares/Third_Party/FreeRTOS/Source/include -I ../Middlewares/Third_Party/FreeRTOS/Source/portable/RVDS/ARM_CM4F -I ../Drivers/CMSIS/Device/ST/STM32G4xx/Include -I ../Drivers/CMSIS/Include -I ../Services/Diagnostic -I ../Services/DataExchange -I ../Application-I.\RTE\_RobotJoint-ID:\Keil_v5\ARM\Packs\ARM\CMSIS\5.9.0\CMSIS\Core\Include-D__UVISION_VERSION="539" -D_RTE_ -DSTM32G474xx -D_RTE_ -DUSE_HAL_DRIVER -DSTM32G474xx-o robotjoint\state_machine.o --omf_browse robotjoint\state_machine.crf --depend robotjoint\state_machine.d)
 I (..\Application\state_machine.h)(0x6B212B26)
 I (D:\Keil_v5\ARM\Compiler_5.06\include\stdbool.h)(0x5E8E3CC2)

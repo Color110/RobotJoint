@@ -5,6 +5,12 @@
 
 #include <stdio.h>
 #include "task_manager.h"
+#include "system_sync.h"
+
+volatile uint32_t g_startup_seen;
+
+volatile uint32_t g_startup_timeout;
+
 volatile uint32_t g_uart_tx_started;
 
 volatile uint32_t g_uart_tx_drop;
@@ -16,11 +22,20 @@ void Task_Telemetry_Run(void *arg)
 
     static char line[320];
 
-    TickType_t last =
-        xTaskGetTickCount();
+    EventBits_t bits = SystemSync_WaitStartup(
+            pdMS_TO_TICKS(1500)
+        );
 
-    const TickType_t period =
-        pdMS_TO_TICKS(1000);
+    g_startup_seen = (uint32_t)(
+            bits & SYNC_ALL_READY
+        );
+
+    g_startup_timeout = ((bits & SYNC_ALL_READY)
+            != SYNC_ALL_READY);
+
+    TickType_t last = xTaskGetTickCount();
+
+    const TickType_t period = pdMS_TO_TICKS(1000);
 
     for (;;)
     {
@@ -51,7 +66,8 @@ void Task_Telemetry_Run(void *arg)
             "exec=%lu/%lu "
             "jitter=%lu/%lu "
             "late=%lu/%lu diag=%u/%lu "
-            "stack=%lu/%lu/%lu/%lu\r\n",    
+            "stack=%lu/%lu/%lu/%lu "
+            "boot=%02lX/%lu\r\n",       
 
             (unsigned long)h.active,
             (unsigned long)h.latched,
@@ -77,7 +93,11 @@ void Task_Telemetry_Run(void *arg)
             (unsigned long)d.tasks[TASK_SERVICE].min_free_bytes,
             (unsigned long)d.tasks[TASK_SUPERVISOR].min_free_bytes,
             (unsigned long)d.tasks[TASK_SAFETY].min_free_bytes,
-            (unsigned long)d.tasks[TASK_TELEMETRY].min_free_bytes
+            (unsigned long)d.tasks[TASK_TELEMETRY].min_free_bytes,
+
+            (unsigned long)g_startup_seen,
+
+            (unsigned long)g_startup_timeout
         );
 
 

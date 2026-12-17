@@ -1,5 +1,6 @@
 #include "health_monitor.h"
 #include "task.h"
+#include "system_sync.h"
 
 static HealthSnapshot_t g_health;
 
@@ -18,9 +19,17 @@ void Health_Report(
 
     TickType_t now = xTaskGetTickCount();
 
+    bool first;
+
     taskENTER_CRITICAL();
 
-    HealthSlot_t *s = &g_health.slots[id];
+    HealthSlot_t *s =
+        &g_health.slots[id];
+
+
+    /* 判断是否首次报告心跳 */
+
+    first = !s->seen;
 
     s->seen = true;
     s->last = now;
@@ -35,6 +44,18 @@ void Health_Report(
     s->faults = faults;
 
     taskEXIT_CRITICAL();
+
+
+    /* 首次完成业务后设置就绪事件 */
+
+    if (first)
+    {
+        SystemSync_Mark(
+            id == HEALTH_SERVICE
+            ? SYNC_SERVICE_READY
+            : SYNC_SUPERVISOR_READY
+        );
+    }
 }
 
 

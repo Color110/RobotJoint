@@ -3,7 +3,7 @@
 
 #include <string.h>
 
-static uint8_t tx_buffer[256];
+static uint8_t tx_buffer[320];
 
 bool BSP_UART_TrySend(
     const char *data,

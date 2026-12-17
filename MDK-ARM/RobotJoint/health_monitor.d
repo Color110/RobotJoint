@@ -12,3 +12,6 @@ robotjoint\health_monitor.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/
 robotjoint\health_monitor.o: D:\Keil_v5\ARM\Compiler_5.06\Bin\..\include\stdbool.h
 robotjoint\health_monitor.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/task.h
 robotjoint\health_monitor.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/list.h
+robotjoint\health_monitor.o: ../Services/DataExchange/system_sync.h
+robotjoint\health_monitor.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/event_groups.h
+robotjoint\health_monitor.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/timers.h

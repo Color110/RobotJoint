@@ -47,3 +47,6 @@ robotjoint\main.o: ../Tasks/task_manager.h
 robotjoint\main.o: D:\Keil_v5\ARM\Compiler_5.06\Bin\..\include\stdbool.h
 robotjoint\main.o: ../BSP/bsp_time.h
 robotjoint\main.o: ../Services/DataExchange/command_buffer.h
+robotjoint\main.o: ../Services/DataExchange/system_sync.h
+robotjoint\main.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/event_groups.h
+robotjoint\main.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/timers.h
