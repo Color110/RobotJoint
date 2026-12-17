@@ -11,11 +11,11 @@ robotjoint\task_telemetry.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/
 robotjoint\task_telemetry.o: ../Middlewares/Third_Party/FreeRTOS/Source/portable/RVDS/ARM_CM4F/portmacro.h
 robotjoint\task_telemetry.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/mpu_wrappers.h
 robotjoint\task_telemetry.o: D:\Keil_v5\ARM\Compiler_5.06\Bin\..\include\stdbool.h
-robotjoint\task_telemetry.o: ../BSP/bsp_uart.h
+robotjoint\task_telemetry.o: ..\Tasks\task_manager.h
 robotjoint\task_telemetry.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/task.h
 robotjoint\task_telemetry.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/list.h
-robotjoint\task_telemetry.o: D:\Keil_v5\ARM\Compiler_5.06\Bin\..\include\stdio.h
-robotjoint\task_telemetry.o: ..\Tasks\task_manager.h
 robotjoint\task_telemetry.o: ../Services/DataExchange/system_sync.h
 robotjoint\task_telemetry.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/event_groups.h
 robotjoint\task_telemetry.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/timers.h
+robotjoint\task_telemetry.o: ../BSP/bsp_uart.h
+robotjoint\task_telemetry.o: D:\Keil_v5\ARM\Compiler_5.06\Bin\..\include\stdio.h

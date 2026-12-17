@@ -2,6 +2,7 @@
 "robotjoint\startup_stm32g474xx.o"
 "robotjoint\main.o"
 "robotjoint\gpio.o"
+"robotjoint\dma.o"
 "robotjoint\usart.o"
 "robotjoint\stm32g4xx_it.o"
 "robotjoint\stm32g4xx_hal_msp.o"

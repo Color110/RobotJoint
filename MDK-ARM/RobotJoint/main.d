@@ -32,6 +32,7 @@ robotjoint\main.o: ../Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_tim.h
 robotjoint\main.o: ../Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_tim_ex.h
 robotjoint\main.o: ../Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_uart.h
 robotjoint\main.o: ../Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_uart_ex.h
+robotjoint\main.o: ../Core/Inc/dma.h
 robotjoint\main.o: ../Core/Inc/usart.h
 robotjoint\main.o: ../Core/Inc/gpio.h
 robotjoint\main.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/FreeRTOS.h
