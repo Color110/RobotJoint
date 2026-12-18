@@ -2,6 +2,7 @@
 #define BSP_UART_H
 
 #include <stdint.h>
+#include <stdbool.h>
 
 typedef enum {                                  /* 定义 UART 发送结果状态码枚举 */
     BSP_UART_TX_OK = 0,                         /* 发送成功，数据已完整发出 */
@@ -21,5 +22,25 @@ BspUartTxResult_t BSP_UART_SendWait(const char *data, uint16_t len);
 extern volatile uint32_t g_uart_tx_abort_fail;
 /* 全局统计变量：记录 UART 发送中止（abort）失败的累计次数
  * volatile：该变量可能在中断服务程序中被修改，禁止编译器优化缓存 */
+
+/* UART接收故障码 */
+enum {
+    UART_RX_FAULT_START    = 1U << 0,
+    UART_RX_FAULT_OVERFLOW = 1U << 1,
+    UART_RX_FAULT_LINE     = 1U << 2,
+    UART_RX_FAULT_DMA      = 1U << 3,
+    UART_RX_FAULT_COUNTER  = 1U << 4
+};
+
+/* 接收接口 */
+bool BSP_UART_RxStart(void);
+uint32_t BSP_UART_RxRead(uint8_t *dst, uint32_t len);
+void BSP_UART_RxServiceFault(void);
+
+/* 接收诊断变量 */
+extern volatile uint32_t g_uart_rx_fault;
+extern volatile uint32_t g_uart_rx_bytes;
+extern volatile uint32_t g_uart_rx_events;
+extern volatile uint32_t g_uart_rx_abort_fail;
 
 #endif

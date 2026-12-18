@@ -1,0 +1,17 @@
+robotjoint\uart_console.o: ..\Communication\uart_console.c
+robotjoint\uart_console.o: ..\Communication\uart_console.h
+robotjoint\uart_console.o: D:\Keil_v5\ARM\Compiler_5.06\Bin\..\include\stdbool.h
+robotjoint\uart_console.o: D:\Keil_v5\ARM\Compiler_5.06\Bin\..\include\stdint.h
+robotjoint\uart_console.o: ../BSP/bsp_uart.h
+robotjoint\uart_console.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/FreeRTOS.h
+robotjoint\uart_console.o: D:\Keil_v5\ARM\Compiler_5.06\Bin\..\include\stddef.h
+robotjoint\uart_console.o: ../Core/Inc/FreeRTOSConfig.h
+robotjoint\uart_console.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/projdefs.h
+robotjoint\uart_console.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/portable.h
+robotjoint\uart_console.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/deprecated_definitions.h
+robotjoint\uart_console.o: ../Middlewares/Third_Party/FreeRTOS/Source/portable/RVDS/ARM_CM4F/portmacro.h
+robotjoint\uart_console.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/mpu_wrappers.h
+robotjoint\uart_console.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/queue.h
+robotjoint\uart_console.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/task.h
+robotjoint\uart_console.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/list.h
+robotjoint\uart_console.o: D:\Keil_v5\ARM\Compiler_5.06\Bin\..\include\string.h

@@ -340,7 +340,7 @@
               <MiscControls></MiscControls>
               <Define>USE_HAL_DRIVER,STM32G474xx</Define>
               <Undefine></Undefine>
-              <IncludePath>../Core/Inc;../Drivers/STM32G4xx_HAL_Driver/Inc;../Drivers/STM32G4xx_HAL_Driver/Inc/Legacy;../BSP;../Tasks;../Config;../Middlewares/Third_Party/FreeRTOS/Source/include;../Middlewares/Third_Party/FreeRTOS/Source/portable/RVDS/ARM_CM4F;../Drivers/CMSIS/Device/ST/STM32G4xx/Include;../Drivers/CMSIS/Include;../Services/Diagnostic;../Services/DataExchange;../Application</IncludePath>
+              <IncludePath>../Core/Inc;../Drivers/STM32G4xx_HAL_Driver/Inc;../Drivers/STM32G4xx_HAL_Driver/Inc/Legacy;../BSP;../Tasks;../Config;../Middlewares/Third_Party/FreeRTOS/Source/include;../Middlewares/Third_Party/FreeRTOS/Source/portable/RVDS/ARM_CM4F;../Drivers/CMSIS/Device/ST/STM32G4xx/Include;../Drivers/CMSIS/Include;../Services/Diagnostic;../Services/DataExchange;../Application;..\Communication</IncludePath>
             </VariousControls>
           </Cads>
           <Aads>
@@ -986,6 +986,11 @@
               <FileType>1</FileType>
               <FilePath>..\Services\DataExchange\system_sync.c</FilePath>
             </File>
+            <File>
+              <FileName>ring_buffer.c</FileName>
+              <FileType>1</FileType>
+              <FilePath>..\Services\DataExchange\ring_buffer.c</FilePath>
+            </File>
           </Files>
         </Group>
         <Group>
@@ -995,6 +1000,16 @@
               <FileName>state_machine.c</FileName>
               <FileType>1</FileType>
               <FilePath>..\Application\state_machine.c</FilePath>
+            </File>
+          </Files>
+        </Group>
+        <Group>
+          <GroupName>Communication</GroupName>
+          <Files>
+            <File>
+              <FileName>uart_console.c</FileName>
+              <FileType>1</FileType>
+              <FilePath>..\Communication\uart_console.c</FilePath>
             </File>
           </Files>
         </Group>

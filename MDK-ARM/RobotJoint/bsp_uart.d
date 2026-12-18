@@ -1,6 +1,7 @@
 robotjoint\bsp_uart.o: ..\BSP\bsp_uart.c
 robotjoint\bsp_uart.o: ..\BSP\bsp_uart.h
 robotjoint\bsp_uart.o: D:\Keil_v5\ARM\Compiler_5.06\Bin\..\include\stdint.h
+robotjoint\bsp_uart.o: D:\Keil_v5\ARM\Compiler_5.06\Bin\..\include\stdbool.h
 robotjoint\bsp_uart.o: ../Core/Inc/usart.h
 robotjoint\bsp_uart.o: ../Core/Inc/main.h
 robotjoint\bsp_uart.o: ../Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal.h
@@ -43,5 +44,5 @@ robotjoint\bsp_uart.o: ../Middlewares/Third_Party/FreeRTOS/Source/portable/RVDS/
 robotjoint\bsp_uart.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/mpu_wrappers.h
 robotjoint\bsp_uart.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/task.h
 robotjoint\bsp_uart.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/list.h
-robotjoint\bsp_uart.o: D:\Keil_v5\ARM\Compiler_5.06\Bin\..\include\stdbool.h
 robotjoint\bsp_uart.o: D:\Keil_v5\ARM\Compiler_5.06\Bin\..\include\string.h
+robotjoint\bsp_uart.o: ../Services/DataExchange/ring_buffer.h

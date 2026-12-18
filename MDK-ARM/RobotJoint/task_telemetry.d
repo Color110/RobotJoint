@@ -19,3 +19,5 @@ robotjoint\task_telemetry.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/
 robotjoint\task_telemetry.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/timers.h
 robotjoint\task_telemetry.o: ../BSP/bsp_uart.h
 robotjoint\task_telemetry.o: D:\Keil_v5\ARM\Compiler_5.06\Bin\..\include\stdio.h
+robotjoint\task_telemetry.o: ..\Communication\uart_console.h
+robotjoint\task_telemetry.o: D:\Keil_v5\ARM\Compiler_5.06\Bin\..\include\string.h

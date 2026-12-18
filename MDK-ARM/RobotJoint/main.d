@@ -51,3 +51,4 @@ robotjoint\main.o: ../Services/DataExchange/command_buffer.h
 robotjoint\main.o: ../Services/DataExchange/system_sync.h
 robotjoint\main.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/event_groups.h
 robotjoint\main.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/timers.h
+robotjoint\main.o: ..\Communication\uart_console.h

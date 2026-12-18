@@ -11,7 +11,7 @@
 #include "FreeRTOS.h"
 #include "task.h"
 #include "health_monitor.h"
-
+#include "uart_console.h"
 /* 仅用于断电故障注入实验 */
 volatile uint32_t g_demo_skip_service_beat;
 
@@ -232,7 +232,9 @@ void Task_Service_Run(void)
 
             diag = now;
         }
-
+        
+        /* 处理串口接收数据 */
+        Console_Poll();
 
         /* 8. 结束性能统计 */
 

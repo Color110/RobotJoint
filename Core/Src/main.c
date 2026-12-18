@@ -30,6 +30,8 @@
 #include "bsp_time.h"
 #include "command_buffer.h"
 #include "system_sync.h"
+#include "uart_console.h"
+
 /* USER CODE END Includes */
 
 /* Private typedef -----------------------------------------------------------*/
@@ -119,6 +121,11 @@ int main(void)
       for (;;)
       {
       }
+  }
+  if (!Console_Init()) {
+      Error_Handler();
+
+      for (;;) {}
   }
 
   if (!TaskManager_Init())

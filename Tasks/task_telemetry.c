@@ -5,6 +5,8 @@
 #include "bsp_uart.h"
 #include "task.h"
 #include <stdio.h>
+#include "uart_console.h"
+#include <string.h>
 
 /* 系统启动诊断 */
 volatile uint32_t g_startup_seen;
@@ -19,6 +21,25 @@ volatile uint32_t g_uart_tx_error;
 volatile uint32_t g_uart_tx_start_fail;
 volatile uint32_t g_uart_tx_locked;
 
+static void SendFrame(const char *data, uint16_t len)
+{
+    BspUartTxResult_t r = BSP_UART_SendWait(data, len);
+
+    if (r == BSP_UART_TX_OK || r == BSP_UART_TX_TIMEOUT || r == BSP_UART_TX_IRQ_ERROR)
+        ++g_uart_tx_started;
+
+    if (r == BSP_UART_TX_OK) {
+        ++g_uart_tx_done;
+        return;
+    }
+
+    ++g_uart_tx_drop;
+
+    if (r == BSP_UART_TX_TIMEOUT) ++g_uart_tx_timeout;
+    if (r == BSP_UART_TX_IRQ_ERROR) ++g_uart_tx_error;
+    if (r == BSP_UART_TX_START_FAIL) ++g_uart_tx_start_fail;
+    if (r == BSP_UART_TX_LOCKED) ++g_uart_tx_locked;
+}
 
 void Task_Telemetry_Run(void *arg)
 {
@@ -27,6 +48,7 @@ void Task_Telemetry_Run(void *arg)
     static char line[320];
 
     /* 1. 系统启动同步 */
+    (void)BSP_UART_RxStart();
     EventBits_t bits = SystemSync_WaitStartup(pdMS_TO_TICKS(1500));
 
     g_startup_seen = (uint32_t)(bits & SYNC_ALL_READY);
@@ -37,6 +59,18 @@ void Task_Telemetry_Run(void *arg)
 
     for (;;)
     {
+        /* 处理异常接收 */
+        BSP_UART_RxServiceFault();
+
+        /* 每周期最多发送两条指令回复 */
+        for (unsigned i = 0; i < 2U; ++i) {
+            const char *reply = Console_TakeReply();
+
+            if (reply == NULL) break;
+
+            SendFrame(reply, (uint16_t)strlen(reply));
+        }
+
         /* 2. 获取系统诊断快照 */
         HealthSnapshot_t h;
         Health_Read(&h);
@@ -73,24 +107,7 @@ void Task_Telemetry_Run(void *arg)
         }
         else
         {
-            BspUartTxResult_t r = BSP_UART_SendWait(line, (uint16_t)n);
-
-            if (r == BSP_UART_TX_OK || r == BSP_UART_TX_TIMEOUT || r == BSP_UART_TX_IRQ_ERROR)
-                ++g_uart_tx_started;
-
-            if (r == BSP_UART_TX_OK)
-            {
-                ++g_uart_tx_done;
-            }
-            else
-            {
-                ++g_uart_tx_drop;
-
-                if (r == BSP_UART_TX_TIMEOUT) ++g_uart_tx_timeout;
-                if (r == BSP_UART_TX_IRQ_ERROR) ++g_uart_tx_error;
-                if (r == BSP_UART_TX_START_FAIL) ++g_uart_tx_start_fail;
-                if (r == BSP_UART_TX_LOCKED) ++g_uart_tx_locked;
-            }
+            SendFrame(line, (uint16_t)n);
         }
 
         /* 5. 固定周期调度 */
