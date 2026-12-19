@@ -1,0 +1,5 @@
+--c99 -c --cpu Cortex-M4.fp.sp -g -O3 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32G4xx_HAL_Driver/Inc -I ../Drivers/STM32G4xx_HAL_Driver/Inc/Legacy -I ../BSP -I ../Tasks -I ../Config -I ../Middlewares/Third_Party/FreeRTOS/Source/include -I ../Middlewares/Third_Party/FreeRTOS/Source/portable/RVDS/ARM_CM4F -I ../Drivers/CMSIS/Device/ST/STM32G4xx/Include -I ../Drivers/CMSIS/Include -I ../Services/Diagnostic -I ../Services/DataExchange -I ../Application -I ..\Communication
+-I.\RTE\_RobotJoint
+-ID:\Keil_v5\ARM\Packs\ARM\CMSIS\5.9.0\CMSIS\Core\Include
+-D__UVISION_VERSION="539" -D_RTE_ -DSTM32G474xx -D_RTE_ -DUSE_HAL_DRIVER -DSTM32G474xx
+-o robotjoint\stm32g4xx_hal_dma.o --omf_browse robotjoint\stm32g4xx_hal_dma.crf --depend robotjoint\stm32g4xx_hal_dma.d "../Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_dma.c"

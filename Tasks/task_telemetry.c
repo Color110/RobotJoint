@@ -107,7 +107,7 @@ void Task_Telemetry_Run(void *arg)
         }
         else
         {
-            SendFrame(line, (uint16_t)n);
+            //SendFrame(line, (uint16_t)n);
         }
 
         /* 5. 固定周期调度 */

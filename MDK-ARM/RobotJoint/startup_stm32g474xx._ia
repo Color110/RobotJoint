@@ -1,0 +1,5 @@
+--cpu Cortex-M4.fp.sp -g --apcs=interwork 
+-I.\RTE\_RobotJoint
+-ID:\Keil_v5\ARM\Packs\ARM\CMSIS\5.9.0\CMSIS\Core\Include
+--pd "__UVISION_VERSION SETA 539" --pd "_RTE_ SETA 1" --pd "STM32G474xx SETA 1" --pd "_RTE_ SETA 1"
+--list startup_stm32g474xx.lst --xref -o robotjoint\startup_stm32g474xx.o --depend robotjoint\startup_stm32g474xx.d "startup_stm32g474xx.s"

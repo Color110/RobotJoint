@@ -4,7 +4,7 @@
 #include "queue.h"
 #include <string.h>
 
-#define REPLY_CAPACITY 8U
+#define REPLY_CAPACITY 32U
 
 /* 回复消息类型 */
 typedef enum {
